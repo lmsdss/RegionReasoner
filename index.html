@@ -22,7 +22,7 @@
   <title>RegionReasoner · ICLR 2026</title>
   <link rel="canonical" href="https://wenfangsun.cn/RegionReasoner/">
   <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css?v=project-video">
   <script src="app.js" defer></script>
 </head>
 <body>
@@ -58,6 +58,7 @@
     <p class="author-notes">* Equal contribution &nbsp; · &nbsp; † Corresponding author</p>
     <div class="hero-links">
       <a class="button primary" href="https://arxiv.org/pdf/2602.03733" target="_blank" rel="noopener"><svg class="icon"><use href="#i-paper"/></svg>Paper <span>↗</span></a>
+      <a class="button" href="#video"><svg class="icon" aria-hidden="true"><use href="#i-play"/></svg>Watch video</a>
       <a class="button" href="https://github.com/lmsdss/RegionReasoner" target="_blank" rel="noopener"><svg class="icon"><use href="#i-code"/></svg>Code</a>
       <a class="button" href="https://huggingface.co/lmsdss/RegionReasoner-7B" target="_blank" rel="noopener"><svg class="icon"><use href="#i-model"/></svg>Model</a>
       <a class="button" href="#resources"><svg class="icon"><use href="#i-data"/></svg>Dataset</a>
@@ -94,6 +95,14 @@
     <div class="demo-controls"><div class="playback"><button class="control-button" id="play-button" aria-label="Pause animation"><svg class="icon"><use href="#i-pause"/></svg></button><button class="control-button" id="replay-button" aria-label="Restart animation"><svg class="icon"><use href="#i-replay"/></svg></button><div class="round-tabs" aria-label="Select dialogue turn"><button data-round="0" aria-pressed="true">Round 1</button><button data-round="1" aria-pressed="false">Round 2</button><button data-round="2" aria-pressed="false">Round 3</button></div></div><div class="phase-tabs" aria-label="Select trajectory step"><button data-phase="0" aria-pressed="true">Scene</button><span>→</span><button data-phase="1" aria-pressed="false">Focus</button><span>→</span><button data-phase="2" aria-pressed="false">Think</button><span>→</span><button data-phase="3" aria-pressed="false">Answer</button></div><button class="next-button" id="next-button" aria-label="Advance to next step">Next <svg class="icon"><use href="#i-arrow"/></svg></button></div>
     <div class="demo-progress"><div id="demo-progress-fill"></div></div>
     <p class="demo-footnote">Adapted from the paper’s baseball example. Traces and output coordinates are simplified for explanation; this is an animation, not live inference.</p>
+  </section>
+
+  <section id="video" class="project-video-section wrap" aria-labelledby="video-title">
+    <h2 id="video-title">Video overview</h2>
+    <video class="project-video" controls playsinline preload="none" width="1280" height="720" poster="assets/social-card.png" aria-labelledby="video-title">
+      <source src="/data/regionreasoner-intro.mp4" type="video/mp4">
+      <a href="/data/regionreasoner-intro.mp4">Open the RegionReasoner video</a>
+    </video>
   </section>
 
   <section class="overview wrap section-space" aria-labelledby="overview-title">

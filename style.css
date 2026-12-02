@@ -38,3 +38,26 @@
 @media(max-width:760px){.hero-brand{gap:15px}.lab-logo{width:52px;height:52px;border-radius:11px}}
 .authors a{color:var(--green);text-decoration:underline;text-decoration-color:#bacba9;text-underline-offset:3px;transition:text-decoration-color .15s}
 .authors a:hover{text-decoration-color:var(--green)}
+
+.hero-links {
+  flex-wrap: wrap;
+}
+
+.project-video-section {
+  max-width: 860px;
+  padding-top: clamp(44px, 7vw, 88px);
+}
+
+.project-video-section h2 {
+  margin-bottom: 18px;
+}
+
+.project-video {
+  display: block;
+  width: 100%;
+  height: auto;
+  aspect-ratio: 16 / 9;
+  border: 1px solid var(--line);
+  border-radius: 6px;
+  background: var(--bg);
+}
