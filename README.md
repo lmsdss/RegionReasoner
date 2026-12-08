@@ -3,7 +3,7 @@
 **Region-Grounded Multi-Round Visual Reasoning · ICLR 2026**
 
 [![Paper](docs/assets/badge-paper.svg)](https://arxiv.org/abs/2602.03733)
-[![Project Page](docs/assets/badge-project.svg)](https://wenfangsun.cn/RegionReasoner/)
+[![Project Page](docs/assets/badge-project.svg)](https://wenfangsun.com/RegionReasoner/)
 [![Model](docs/assets/badge-model.svg)](https://huggingface.co/lmsdss/RegionReasoner-7B)
 [![Training Data](docs/assets/badge-train-data.svg)](https://huggingface.co/datasets/lmsdss/regionreasoner_data)
 [![Test Data](docs/assets/badge-test-data.svg)](https://huggingface.co/datasets/lmsdss/regionreasoner_test_data)
@@ -20,7 +20,7 @@
 
 Each round produces a structured trajectory: `<scene>` → `<focus>` → `<think>` → `<answer>`. Reference citation and global–local consistency rewards connect reasoning to visual evidence across turns.
 
-Explore the [interactive project page](https://wenfangsun.cn/RegionReasoner/) for an animated walkthrough and experimental results.
+Explore the [interactive project page](https://wenfangsun.com/RegionReasoner/) for an animated walkthrough and experimental results.
 
 ## Contents
 
